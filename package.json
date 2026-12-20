@@ -1,0 +1,19 @@
+{
+  "name": "eds-video-link-generator",
+  "version": "1.0.0",
+  "description": "Ed's Video Link Generator — web video and audio downloader powered by Node.js, Express, yt-dlp, and FFmpeg.",
+  "type": "module",
+  "private": true,
+  "engines": {
+    "node": ">=22.0.0"
+  },
+  "scripts": {
+    "setup": "node scripts/ensure-ytdlp.mjs",
+    "start": "node src/server.mjs",
+    "verify": "node scripts/verify.mjs"
+  },
+  "dependencies": {
+    "express": "^5.1.0",
+    "ffmpeg-static": "^5.2.0"
+  }
+}

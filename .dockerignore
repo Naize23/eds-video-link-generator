@@ -1,0 +1,11 @@
+node_modules
+bin
+downloads
+data
+.git
+.vercel
+.env
+.env.local
+*.log
+*.tmp
+.DS_Store
